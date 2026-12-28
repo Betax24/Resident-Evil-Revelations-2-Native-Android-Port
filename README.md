@@ -18,7 +18,7 @@ An unofficial **ARM64 (`arm64-v8a`) native Android port** of the Nintendo Switch
 
 ---
 
-## Key Highlights (v1.0)
+## Key Highlights (v1.0.1)
 
 * **Native ARM64 `-O2` Host & Stripped Binary:** Compiled with `-O2 -fno-strict-aliasing` across both `dmcore` and `dmhost_app`, stripping the packaged `libdmhost_010095300212a000.so` from **11.93 MB → 2.58 MB** (uncompressed, page-aligned) while preserving full unstripped symbols separately for debugging.
 * **Direct `spv.zip` Streaming + Persistent `spv.idx` Index:** Streams shaders straight from the uncompressed `spv.zip` archive (~11.42 GiB) with zero extraction required. Builds a persistent read-only `MAP_SHARED` mmap index (`spv.idx`, `DMSZIDX1`) on first launch so subsequent boots skip rescanning the archive. Clearing the pipeline cache preserves `spv.idx`.
@@ -93,7 +93,7 @@ An unofficial **ARM64 (`arm64-v8a`) native Android port** of the Nintendo Switch
 
 ---
 
-## Known Notes (v1.0)
+## Known Notes (v1.0.1)
 
 * **`MODS (DEV)`:** Early-stage menu; keep disabled if troubleshooting texture or boot issues.
 
