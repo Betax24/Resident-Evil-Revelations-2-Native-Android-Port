@@ -106,4 +106,6 @@ An unofficial **ARM64 (`arm64-v8a`) native Android port** of the Nintendo Switch
 
 When reporting a bug, export your session log from **Settings → Compatibility & Fixes → Export Session Log** and include your device model, SoC/GPU, RAM size, Android version, active Vulkan driver, and steps to reproduce.
 
+---
+
 Built & maintained by **Betax24**.
