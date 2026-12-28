@@ -1,0 +1,42 @@
+Resident Evil Revelations 2 — Native Android Port
+Package ID: com.betax24.residentevilrevelations2
+Title ID:   010095300212A000
+Author:     Betax24
+GitHub:     https://github.com/Betax24/Resident-Evil-Revelations-2-Native-Android-Port
+Telegram:   https://t.me/betax2
+
+Scope of License
+----------------
+The MIT License in the accompanying LICENSE file applies only to the original
+launcher, UI, configuration, and build/patch code created by Betax24 for this
+project.
+
+No Game Assets Included
+-----------------------
+This repository and its release APKs do not include, host, or distribute any
+copyrighted game files, ROMs, NSPs, firmware, keys, RomFS, ExeFS, or shader
+archives (spv.zip). Users must supply their own legally obtained copy of
+Resident Evil Revelations 2.
+
+Trademark Disclaimer
+--------------------
+This is an unofficial fan-made port and is not affiliated with, sponsored by,
+or endorsed by Capcom Co., Ltd. or Nintendo Co., Ltd. "Resident Evil",
+"Resident Evil Revelations 2", and related marks and assets are trademarks of
+Capcom Co., Ltd. "Nintendo Switch" is a trademark of Nintendo Co., Ltd.
+
+Third-Party Components
+----------------------
+The runtime and packaged native libraries incorporate or link against
+third-party open-source projects, each remaining governed by its own
+respective license and copyright holders:
+
+- DroidPlayCore (dmcore / libdmhost runtime & Vulkan backend)
+- adrenotools (libadrenotools, hook_impl, main_hook)
+- linkernsbypass
+- libvpx
+- stb_vorbis
+- Khronos Vulkan-Headers
+
+Before redistributing source or modified binaries, review and comply with the
+license terms in each upstream component's repository.
