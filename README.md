@@ -85,7 +85,7 @@ An unofficial **ARM64 (`arm64-v8a`) native Android port** of the Nintendo Switch
 2. **Prepare Your Game Folder (~35 GB+ total):** Place your legally extracted Switch game files into one folder on internal storage or SD card:
    ```text
    ResidentEvilRevelations2/
-   ├── RomFS/
+   ├── RomFS.img/
    └── spv.zip          # Keep uncompressed (~35.3 GiB); do NOT unzip
    ```
 3. **Select Folder & Launch:** Open the app, grant **All Files Access**, tap **GAME DATA**, select your `ResidentEvilRevelations2` folder, and tap **PLAY**.
